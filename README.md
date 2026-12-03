@@ -154,6 +154,7 @@ git push
 | [0160-intersection-of-two-linked-lists](https://github.com/Dinesh-1208/LeetBank/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0460-lfu-cache](https://github.com/Dinesh-1208/LeetBank/tree/main/0460-lfu-cache/) | Hard |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Dinesh-1208/LeetBank/tree/main/1171-remove-zero-sum-consecutive-nodes-from-linked-list/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dinesh-1208/LeetBank/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Dynamic Programming
@@ -180,6 +181,7 @@ git push
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dinesh-1208/LeetBank/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dinesh-1208/LeetBank/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Dinesh-1208/LeetBank/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dinesh-1208/LeetBank/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2028-find-missing-observations](https://github.com/Dinesh-1208/LeetBank/tree/main/2028-find-missing-observations/) | Medium |
@@ -252,6 +254,7 @@ git push
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Dinesh-1208/LeetBank/tree/main/0146-lru-cache/) | Medium |
 | [0460-lfu-cache](https://github.com/Dinesh-1208/LeetBank/tree/main/0460-lfu-cache/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
