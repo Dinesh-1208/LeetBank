@@ -86,6 +86,7 @@ git push
 | [0856-score-of-parentheses](https://github.com/Dinesh-1208/LeetBank/tree/main/0856-score-of-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Dinesh-1208/LeetBank/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Dinesh-1208/LeetBank/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Dinesh-1208/LeetBank/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Dinesh-1208/LeetBank/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -156,6 +157,7 @@ git push
 | [0160-intersection-of-two-linked-lists](https://github.com/Dinesh-1208/LeetBank/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0460-lfu-cache](https://github.com/Dinesh-1208/LeetBank/tree/main/0460-lfu-cache/) | Hard |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Dinesh-1208/LeetBank/tree/main/1171-remove-zero-sum-consecutive-nodes-from-linked-list/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dinesh-1208/LeetBank/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -177,12 +179,14 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Dinesh-1208/LeetBank/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dinesh-1208/LeetBank/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dinesh-1208/LeetBank/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Dinesh-1208/LeetBank/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dinesh-1208/LeetBank/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -211,6 +215,7 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dinesh-1208/LeetBank/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dinesh-1208/LeetBank/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dinesh-1208/LeetBank/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -304,4 +309,12 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Dinesh-1208/LeetBank/tree/main/1201-ugly-number-iii/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
