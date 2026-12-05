@@ -89,6 +89,7 @@ git push
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Dinesh-1208/LeetBank/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Dinesh-1208/LeetBank/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Dinesh-1208/LeetBank/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
@@ -102,6 +103,7 @@ git push
 | [1021-remove-outermost-parentheses](https://github.com/Dinesh-1208/LeetBank/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Dinesh-1208/LeetBank/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -284,6 +286,7 @@ git push
 | ------- | ------- |
 | [2028-find-missing-observations](https://github.com/Dinesh-1208/LeetBank/tree/main/2028-find-missing-observations/) | Medium |
 | [3360-stone-removal-game](https://github.com/Dinesh-1208/LeetBank/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
