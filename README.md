@@ -88,6 +88,7 @@ git push
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Dinesh-1208/LeetBank/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dinesh-1208/LeetBank/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Dinesh-1208/LeetBank/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Dinesh-1208/LeetBank/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -168,11 +169,13 @@ git push
 | ------- | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Dinesh-1208/LeetBank/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dinesh-1208/LeetBank/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Dinesh-1208/LeetBank/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dinesh-1208/LeetBank/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
