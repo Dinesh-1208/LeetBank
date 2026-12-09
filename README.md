@@ -89,6 +89,7 @@ git push
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dinesh-1208/LeetBank/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Dinesh-1208/LeetBank/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Dinesh-1208/LeetBank/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -162,6 +163,7 @@ git push
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Dinesh-1208/LeetBank/tree/main/1171-remove-zero-sum-consecutive-nodes-from-linked-list/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dinesh-1208/LeetBank/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Dynamic Programming
@@ -198,6 +200,7 @@ git push
 | [2028-find-missing-observations](https://github.com/Dinesh-1208/LeetBank/tree/main/2028-find-missing-observations/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dinesh-1208/LeetBank/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Dinesh-1208/LeetBank/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Dinesh-1208/LeetBank/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dinesh-1208/LeetBank/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dinesh-1208/LeetBank/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -325,4 +328,8 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
