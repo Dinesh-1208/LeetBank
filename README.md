@@ -88,6 +88,7 @@ git push
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Dinesh-1208/LeetBank/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dinesh-1208/LeetBank/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Dinesh-1208/LeetBank/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dinesh-1208/LeetBank/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Dinesh-1208/LeetBank/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
