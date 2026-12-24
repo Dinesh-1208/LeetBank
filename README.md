@@ -191,6 +191,7 @@ git push
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Dinesh-1208/LeetBank/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Dinesh-1208/LeetBank/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +202,7 @@ git push
 | [1357-apply-discount-every-n-orders](https://github.com/Dinesh-1208/LeetBank/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dinesh-1208/LeetBank/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Dinesh-1208/LeetBank/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2028-find-missing-observations](https://github.com/Dinesh-1208/LeetBank/tree/main/2028-find-missing-observations/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dinesh-1208/LeetBank/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Dinesh-1208/LeetBank/tree/main/2256-minimum-average-difference/) | Medium |
@@ -331,6 +333,7 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Dinesh-1208/LeetBank/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Dinesh-1208/LeetBank/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -339,4 +342,8 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Dinesh-1208/LeetBank/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
