@@ -246,6 +246,7 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Dinesh-1208/LeetBank/tree/main/0002-add-two-numbers/) | Medium |
+| [0319-bulb-switcher](https://github.com/Dinesh-1208/LeetBank/tree/main/0319-bulb-switcher/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/Dinesh-1208/LeetBank/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dinesh-1208/LeetBank/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dinesh-1208/LeetBank/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -346,4 +347,8 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Dinesh-1208/LeetBank/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Dinesh-1208/LeetBank/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
