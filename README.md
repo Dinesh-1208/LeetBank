@@ -169,6 +169,7 @@ git push
 | [2301-match-substring-after-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dinesh-1208/LeetBank/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-1208/LeetBank/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +215,7 @@ git push
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Dinesh-1208/LeetBank/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-1208/LeetBank/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +238,7 @@ git push
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dinesh-1208/LeetBank/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-1208/LeetBank/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,6 +308,7 @@ git push
 | [2028-find-missing-observations](https://github.com/Dinesh-1208/LeetBank/tree/main/2028-find-missing-observations/) | Medium |
 | [3360-stone-removal-game](https://github.com/Dinesh-1208/LeetBank/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-1208/LeetBank/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
