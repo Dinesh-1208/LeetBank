@@ -95,6 +95,7 @@ git push
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Dinesh-1208/LeetBank/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Dinesh-1208/LeetBank/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Dinesh-1208/LeetBank/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -260,6 +261,7 @@ git push
 | [3411-maximum-subarray-with-equal-products](https://github.com/Dinesh-1208/LeetBank/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Dinesh-1208/LeetBank/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Dinesh-1208/LeetBank/tree/main/3894-traffic-signal-color/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -309,6 +311,7 @@ git push
 | [3360-stone-removal-game](https://github.com/Dinesh-1208/LeetBank/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dinesh-1208/LeetBank/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Dinesh-1208/LeetBank/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Dinesh-1208/LeetBank/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
