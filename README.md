@@ -217,6 +217,7 @@ git push
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dinesh-1208/LeetBank/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Dinesh-1208/LeetBank/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Dinesh-1208/LeetBank/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Dinesh-1208/LeetBank/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -304,6 +305,7 @@ git push
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-1208/LeetBank/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Dinesh-1208/LeetBank/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dinesh-1208/LeetBank/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Dinesh-1208/LeetBank/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
